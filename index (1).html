@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+<meta charset="utf-8">
+<title>Habeen qurux badan</title>
+<meta name="claude:search" content="A romantic night-sky surprise page in Somali and Arabic: a glowing moon and drifting, twinkling stars, love lines that appear one by one, calm generated music with a play and pause button, a sealed love letter to open, and a final good-night message where the stars gather into a heart. Like a digital love letter or a good-night card.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--sky:#070b24;--sky2:#141a4a;--moon:#fff1d0;--ink:#f4ecff;--soft:#c9c3ea;--rose:#ff86a8;--gold:#f6d38a;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;min-height:100%}
+body{background:radial-gradient(ellipse at 50% 0%,var(--sky2),var(--sky) 70%) fixed var(--sky);color:var(--ink);font:16px/1.6 Poppins,system-ui,sans-serif;text-align:center;overflow-x:clip;-webkit-user-select:none;user-select:none}
+h1,h2{font-family:'Cormorant Garamond',serif;font-weight:700;line-height:1.08;margin:0}
+.ar{font-family:Amiri,serif;direction:rtl;color:var(--gold)}
+button{font:inherit;cursor:pointer;border:0;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.s{position:relative;z-index:1;display:none;min-height:100vh;min-height:100dvh;padding:72px 20px 48px;flex-direction:column;align-items:center;justify-content:center;gap:18px}
+.s.on{display:flex;animation:rise 1s ease}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.btn{background:linear-gradient(135deg,var(--rose),#c86bff);color:#fff;border-radius:999px;padding:14px 30px;font-weight:500;font-size:1.05rem;min-height:48px;box-shadow:0 10px 30px rgba(255,134,168,.35)}
+.btn.ghost{background:rgba(255,255,255,.08);box-shadow:none;border:1px solid rgba(255,255,255,.18)}
+.btn:focus-visible,#play:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.later{opacity:0;pointer-events:none;transition:opacity 1s}
+.later.show{opacity:1;pointer-events:auto}
+#play{position:fixed;top:calc(14px + env(safe-area-inset-top,0px));right:14px;z-index:5;display:flex;align-items:center;gap:8px;background:rgba(10,14,40,.6);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:8px 14px 8px 10px;min-height:44px;backdrop-filter:blur(8px);font-size:.9rem}
+#play i{width:28px;height:28px;border-radius:50%;background:var(--gold);color:#1a1440;display:grid;place-items:center;font-style:normal;font-size:.8rem}
+.eq{display:flex;gap:2px;align-items:flex-end;height:14px}
+.eq b{width:3px;background:var(--gold);border-radius:2px;height:4px}
+#play.on .eq b{animation:eq .9s ease-in-out infinite alternate}
+#play.on .eq b:nth-child(2){animation-delay:.3s}#play.on .eq b:nth-child(3){animation-delay:.6s}
+@keyframes eq{to{height:14px}}
+</style>
+<canvas id="sky" aria-hidden="true"></canvas>
+<button id="play" aria-pressed="false" aria-label="Muusig: daar ama dami"><i id="pi">▶</i><span id="pl">Muusig</span><span class="eq" aria-hidden="true"><b></b><b></b><b></b></span></button>
+
+<style>
+.moon{width:min(46vw,210px);aspect-ratio:1;border-radius:50%;position:relative;background:radial-gradient(circle at 38% 35%,#fffaf0,var(--moon) 55%,#e9d3a6);box-shadow:0 0 60px 18px rgba(255,236,190,.35),0 0 160px 60px rgba(160,150,255,.18);animation:glow 5s ease-in-out infinite alternate,float 8s ease-in-out infinite}
+.moon span{position:absolute;border-radius:50%;background:rgba(200,170,120,.28)}
+@keyframes glow{to{box-shadow:0 0 80px 26px rgba(255,236,190,.45),0 0 200px 80px rgba(160,150,255,.22)}}
+@keyframes float{50%{transform:translateY(-10px)}}
+#intro h1{font-size:clamp(2.2rem,9vw,3.4rem);max-width:12ch}
+#intro .ar{font-size:clamp(1.5rem,6vw,2rem);margin-top:-4px}
+.small{font-size:.85rem;color:var(--soft)}
+</style>
+<section class="s on" id="intro">
+  <div class="moon" aria-hidden="true"><span style="width:18%;height:18%;left:22%;top:30%"></span><span style="width:11%;height:11%;left:58%;top:22%"></span><span style="width:14%;height:14%;left:52%;top:58%"></span><span style="width:7%;height:7%;left:30%;top:66%"></span></div>
+  <p class="small">Hadiyad yar oo jacayl ah 🌙</p>
+  <h1>Habeen qurux badan, <span id="nm1">Hamda</span></h1>
+  <p class="ar">ليلةٌ جميلة… لكِ وحدكِ</p>
+  <button class="btn" id="go">✨ Gal habeenka</button>
+  <p class="small" style="opacity:.6">Tusaale · Sirr Designs</p>
+</section>
+
+<style>
+#lines{display:flex;flex-direction:column;gap:22px;max-width:560px;width:100%}
+.ln{opacity:0;transform:translateY(14px);transition:opacity 1.2s,transform 1.2s}
+.ln.show{opacity:1;transform:none}
+.ln p{margin:0}
+.ln .so{font-family:'Cormorant Garamond',serif;font-size:clamp(1.35rem,5.4vw,1.75rem);font-style:italic;line-height:1.3}
+.ln .ar{font-size:clamp(1.25rem,5vw,1.6rem);margin-top:6px}
+.sep{color:var(--rose);font-size:.9rem;opacity:.7}
+</style>
+<section class="s" id="love">
+  <h2 style="font-size:clamp(1.8rem,7vw,2.4rem);color:var(--gold)">Erayo qalbiga ka yimid</h2>
+  <div id="lines"></div>
+  <button class="btn later" id="toLetter">💌 Warqad ayaa kuu qarsoon</button>
+</section>
+
+<style>
+.env{position:relative;width:min(84vw,320px);aspect-ratio:3/2;cursor:pointer;margin-top:12px;filter:drop-shadow(0 18px 40px rgba(0,0,0,.45));animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.03)}}
+.env svg{position:absolute;inset:0;width:100%;height:100%}
+.seal{position:absolute;left:50%;top:56%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff9db8,#c2185b);display:grid;place-items:center;font-size:1.6rem;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.env.gone{animation:out .7s forwards}
+@keyframes out{to{opacity:0;transform:scale(.8) translateY(30px)}}
+.paper{display:none;width:min(92vw,520px);background:linear-gradient(#fffaf0,#f8ecd5);color:#2b1d3a;border-radius:14px;padding:28px 24px;text-align:start;box-shadow:0 24px 60px rgba(0,0,0,.5);transform-origin:top;animation:unfold 1.1s cubic-bezier(.2,.8,.2,1)}
+.paper.on{display:block}
+@keyframes unfold{from{transform:scaleY(.05);opacity:0}to{transform:none;opacity:1}}
+.paper p{margin:0 0 12px;font-family:'Cormorant Garamond',serif;font-size:1.2rem;line-height:1.5}
+.paper .ar{color:#8a2a52;font-size:1.3rem;text-align:right;margin:14px 0}
+.paper .sig{color:#c2185b;font-style:italic}
+</style>
+<section class="s" id="letter">
+  <h2 style="font-size:clamp(1.8rem,7vw,2.4rem)">Warqad qarsoon 💌</h2>
+  <p class="small" id="tapHint">Taabo shaabadda si aad u furto</p>
+  <div class="env" id="env" role="button" tabindex="0" aria-label="Fur warqadda">
+    <svg viewBox="0 0 300 200" preserveAspectRatio="none" aria-hidden="true"><rect width="300" height="200" rx="14" fill="#f3e2c4"/><path d="M0 14L150 116 300 14" fill="none" stroke="#d9c09a" stroke-width="3"/><path d="M0 200L120 100M300 200L180 100" stroke="#e2cba6" stroke-width="2"/><path d="M14 0H286Q300 0 300 14L150 116 0 14Q0 0 14 0Z" fill="#ead3ad"/></svg>
+    <div class="seal">❤</div>
+  </div>
+  <div class="paper" id="paper">
+    <p>Qalbigayga,</p>
+    <p>Habeen kasta markaan eego dayaxa, adiga ayaan ku arkaa. Waxaad tahay xasilloonida qalbigayga iyo farxadda noloshayda. Mahadsanid inaad adigu tahay adiga.</p>
+    <p>Alle ha ina wada jiro mar walba, jacayl, naxariis iyo farxad.</p>
+    <p class="ar">أحبكِ أكثر مما تقولُ الكلمات، وأكثر مما تحملُ النجومُ من ضوء.</p>
+    <p class="sig">Jacaylkaaga weligiis ❤️</p>
+  </div>
+  <button class="btn later" id="toEnd">✨ Hal farriin oo ugu dambaysa</button>
+</section>
+
+<style>
+#end h1{font-size:clamp(2.3rem,10vw,3.6rem)}
+#end .ar{font-size:clamp(1.6rem,6.5vw,2.2rem)}
+#end .msg{max-width:30ch;color:var(--soft);font-size:1.05rem;margin:0}
+.heartspace{height:min(48vw,230px);margin-bottom:14px}
+.credit{font-size:.8rem;color:var(--soft);opacity:.7;margin-top:18px}
+.credit a{color:inherit}
+</style>
+<section class="s" id="end">
+  <div class="heartspace" aria-hidden="true"></div>
+  <h1>Habeen wanaagsan, <span id="nm2">Hamda</span> 🌙</h1>
+  <p class="ar">تصبحين على خير يا قمري</p>
+  <p class="msg">Riyooyin macaan. Alle ha ku ilaaliyo habeenkan iyo mar walba.</p>
+  <p class="ar" style="font-size:1.25rem;opacity:.9">نامي قريرةَ العين، فأنتِ في قلبي دائمًا</p>
+  <button class="btn ghost" id="again">↺ Dib u bilow</button>
+  <p class="credit"><a id="wa" href="https://wa.me/252638461911">Waxaa sameeyay Sirr Designs 🔐</a></p>
+</section>
+
+<script>
+{
+const NAME='Hamda';
+const LINES=[
+ ['Adiga ayaa ah dayaxa habeenkayga iftiimiya 🌙','أنتِ القمرُ الذي يضيءُ ليلي'],
+ ['Qalbigaygu wuxuu garanayaa magacaaga oo keliya ❤️','قلبي لا يعرفُ إلا اسمَكِ'],
+ ['Xiddig kasta oo samada ku jirta waxay i xasuusisaa indhahaaga ✨','كلُّ نجمةٍ في السماءِ تذكّرني بعينيكِ'],
+ ['Adiga la\'aantaa, habeenku ma dhammaystirmo','بدونكِ لا يكتملُ الليل']
+];
+const $=id=>document.getElementById(id);
+$('nm1').textContent=NAME;$('nm2').textContent=NAME;document.title='Habeen qurux badan, '+NAME;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- sky: stars, shooting stars, heart ---------- */
+const cv=$('sky'),cx=cv.getContext('2d');let W,H,D=Math.min(devicePixelRatio||1,2);
+const stars=[];let heartOn=false,shoot=null,nextShoot=performance.now()+3000;
+function size(){W=innerWidth;H=innerHeight;cv.width=W*D;cv.height=H*D;cx.setTransform(D,0,0,D,0,0);setTargets()}
+function mk(){const n=Math.max(170,Math.round(Math.min(240,W*H/4500)));while(stars.length<n)stars.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.4+.3,t:Math.random()*6,sp:Math.random()*.02+.01,v:Math.random()*.08+.02,tx:null,ty:null})}
+function setTargets(){const hs=stars.slice(0,150),r=document.querySelector('.heartspace').getBoundingClientRect(),ok=r.height>0;
+  const s=ok?r.height/34:Math.min(W,520)/44,cxh=ok?r.left+r.width/2:W/2,cyh=ok?r.top+r.height/2+r.height*.04:Math.min(H*.26,190);
+  hs.forEach((st,i)=>{const t=i/hs.length*Math.PI*2;st.hx=cxh+16*Math.sin(t)**3*s;st.hy=cyh-(13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t))*s})}
+function frame(now){cx.clearRect(0,0,W,H);
+  for(const st of stars){st.t+=st.sp;
+    if(heartOn&&st.hx!=null){st.x+=(st.hx-st.x)*.035;st.y+=(st.hy-st.y)*.035}else if(!reduce){st.x+=st.v;if(st.x>W+2)st.x=-2}
+    const a=.35+.65*Math.abs(Math.sin(st.t));cx.globalAlpha=a;cx.fillStyle=heartOn&&st.hx!=null?'#ffb3c8':'#fff';cx.beginPath();cx.arc(st.x,st.y,heartOn&&st.hx!=null?st.r+1:st.r,0,7);cx.fill()}
+  if(!reduce){if(!shoot&&now>nextShoot)shoot={x:Math.random()*W*.7,y:Math.random()*H*.35,l:0};
+    if(shoot){shoot.l+=1;const k=shoot.l*9;cx.globalAlpha=Math.max(0,1-shoot.l/50);const g=cx.createLinearGradient(shoot.x+k,shoot.y+k*.45,shoot.x+k-90,shoot.y+k*.45-40);g.addColorStop(0,'#fff');g.addColorStop(1,'rgba(255,255,255,0)');
+      cx.strokeStyle=g;cx.lineWidth=2;cx.beginPath();cx.moveTo(shoot.x+k,shoot.y+k*.45);cx.lineTo(shoot.x+k-90,shoot.y+k*.45-40);cx.stroke();if(shoot.l>50){shoot=null;nextShoot=now+4000+Math.random()*5000}}}
+  cx.globalAlpha=1;requestAnimationFrame(frame)}
+addEventListener('resize',()=>{size();mk()});size();mk();requestAnimationFrame(frame);
+
+/* ---------- calm generated music ---------- */
+let ac=null,master=null,playing=false,timer=null,step=0,nextT=0;
+const CH=[[53,57,60,64],[48,52,55,59],[45,48,52,55],[43,47,50,55]];/* Fmaj7 Cmaj7 Am7 G */
+const MEL=[72,74,76,79,81,84];
+const hz=m=>440*2**((m-69)/12);
+function init(){ac=new (window.AudioContext||window.webkitAudioContext)();master=ac.createGain();master.gain.value=0;
+  const lp=ac.createBiquadFilter();lp.type='lowpass';lp.frequency.value=1800;
+  const dl=ac.createDelay(1.5);dl.delayTime.value=.55;const fb=ac.createGain();fb.gain.value=.38;const wet=ac.createGain();wet.gain.value=.35;
+  master.connect(lp);lp.connect(ac.destination);lp.connect(dl);dl.connect(fb);fb.connect(dl);dl.connect(wet);wet.connect(ac.destination)}
+function pad(m,t,d){for(const det of[-6,6]){const o=ac.createOscillator(),g=ac.createGain(),f=ac.createBiquadFilter();o.type='triangle';o.frequency.value=hz(m);o.detune.value=det;
+  f.type='lowpass';f.frequency.value=700;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.035,t+1.6);g.gain.linearRampToValueAtTime(0,t+d);o.connect(f);f.connect(g);g.connect(master);o.start(t);o.stop(t+d+.1)}}
+function bell(m,t){const o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.value=hz(m);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.09,t+.01);g.gain.exponentialRampToValueAtTime(.0008,t+2.4);o.connect(g);g.connect(master);o.start(t);o.stop(t+2.5)}
+function sched(){while(nextT<ac.currentTime+1.2){const bar=Math.floor(step/8)%4,b=step%8;
+  if(b===0)CH[bar].forEach(m=>pad(m,nextT,4.4));
+  if(b===0)bell(CH[bar][0]+24,nextT);
+  if([2,3,5,7].includes(b)&&Math.random()<.65)bell(MEL[Math.floor(Math.random()*MEL.length)],nextT);
+  nextT+=.55;step++}}
+async function toggle(force){try{if(!ac)init();const want=force===undefined?!playing:force;
+  if(want){await ac.resume();if(!timer){nextT=ac.currentTime+.1;sched();timer=setInterval(sched,300)}master.gain.cancelScheduledValues(ac.currentTime);master.gain.linearRampToValueAtTime(.9,ac.currentTime+1.5)}
+  else{master.gain.cancelScheduledValues(ac.currentTime);master.gain.linearRampToValueAtTime(0,ac.currentTime+.6);setTimeout(()=>{if(!playing){clearInterval(timer);timer=null;ac.suspend()}},700)}
+  playing=want;$('play').classList.toggle('on',want);$('play').setAttribute('aria-pressed',String(want));$('pi').textContent=want?'❚❚':'▶';$('pl').textContent=want?'Jooji':'Muusig'}catch(e){$('pl').textContent='Muusig ma shaqeynayo'}}
+$('play').onclick=()=>toggle();
+
+/* ---------- flow ---------- */
+function show(id){document.querySelectorAll('.s').forEach(s=>s.classList.toggle('on',s.id===id));scrollTo(0,0)}
+$('go').onclick=()=>{if(!playing)toggle(true);show('love');
+  const box=$('lines');box.innerHTML=LINES.map(([so,ar],i)=>`<div class="ln">${i?'<div class="sep">✦</div>':''}<p class="so"></p><p class="ar"></p></div>`).join('');
+  [...box.children].forEach((el,i)=>{el.querySelector('.so').textContent=LINES[i][0];el.querySelector('.ar').textContent=LINES[i][1];setTimeout(()=>el.classList.add('show'),600+i*2200)});
+  setTimeout(()=>$('toLetter').classList.add('show'),600+LINES.length*2200)};
+$('toLetter').onclick=()=>show('letter');
+function openLetter(){const e=$('env');if(e.classList.contains('gone'))return;e.classList.add('gone');$('tapHint').style.visibility='hidden';
+  setTimeout(()=>{e.style.display='none';$('paper').classList.add('on')},650);setTimeout(()=>$('toEnd').classList.add('show'),3500)}
+$('env').onclick=openLetter;$('env').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter()}};
+$('toEnd').onclick=()=>{show('end');setTargets();heartOn=true};
+$('again').onclick=()=>{heartOn=false;$('env').classList.remove('gone');$('env').style.display='';$('paper').classList.remove('on');$('tapHint').style.visibility='';
+  document.querySelectorAll('.later').forEach(b=>b.classList.remove('show'));show('intro')};
+}
+</script>
+</body>
+</html>
